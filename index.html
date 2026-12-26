@@ -167,6 +167,9 @@ header.open .mnav{display:flex;flex-direction:column;position:absolute;top:100%;
 <button type="button" id="cm-more" hidden>Show more comments</button>
 </section>
 <style>
+.cm-reply{margin:10px 0 0 16px;padding:10px 14px;border-left:3px solid #8f7bff;border-radius:0 12px 12px 0;background:#8f7bff14}
+.cm-reply strong{color:#a99cff}
+.cm-reply p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .cm label{display:block;margin:0 0 6px;color:#a3acc2;font-size:14px}
 .cm input,.cm textarea{box-sizing:border-box;width:100%;margin:0 0 14px;padding:12px 14px;border:1px solid #232a3a;border-radius:12px;background:#141a27;color:#fff;font:inherit;font-size:16px}
 .cm input{max-width:320px}.cm textarea{resize:vertical}
@@ -707,7 +710,11 @@ function item(d){
  var li=document.createElement('li'),b=document.createElement('strong'),t=document.createElement('time'),p=document.createElement('p');
  b.textContent=d.name||'Anonymous';
  t.textContent=d.createdAt?d.createdAt.toDate().toLocaleDateString('en',{month:'short',day:'numeric',year:'numeric'}):'Just now';
- p.textContent=d.text||'';li.append(b,t,p);return li;
+ p.textContent=d.text||'';li.append(b,t,p);
+ /* reply is added by hand in the Firebase console */
+ if(d.reply){var r=document.createElement('div'),h=document.createElement('strong'),q=document.createElement('p');
+  r.className='cm-reply';h.textContent='Juzt';q.textContent=String(d.reply);r.append(h,q);li.append(r)}
+ return li;
 }
 function listen(){
  var p=cur;
