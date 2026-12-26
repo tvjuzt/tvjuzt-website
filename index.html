@@ -120,13 +120,13 @@ header.open .mnav{display:flex;flex-direction:column;position:absolute;top:100%;
 <div style="margin-top:34px"><div class="dl-row" style="justify-content:center"><span data-only="m"><a data-jz-apk class="dl btn-main" href="#get-juzt" style="background:#8f7bff;color:#0b0e14;border:1.5px solid #8f7bff;text-decoration:none;font-weight:600;font-size:18px;padding:18px 30px;border-radius:999px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span>Download mobile APK</span></a></span><span data-only="tv" hidden><a data-jz-tvapk class="dl btn-main" href="#get-juzt-tv" style="background:#8f7bff;color:#0b0e14;border:1.5px solid #8f7bff;text-decoration:none;font-weight:600;font-size:18px;padding:18px 30px;border-radius:999px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Download TV APK</span></a></span></div><div data-only="tv" hidden><p id="tv-note" role="status" style="margin:14px 0 0;color:#ffc94a;font-size:15px" hidden>The TV download isn’t available yet. Please check back soon.</p></div></div>
 <div style="margin-top:18px;font-size:14px;color:#8993ab;min-height:1.6em"><div data-only="m"><span data-jz-meta></span></div><div data-only="tv" hidden><span data-jz-tvmeta>Not available yet</span></div></div></div>
 <section class="rt" aria-labelledby="rt-h">
-<h2 id="rt-h">Ratings and downloads</h2>
+<h2 id="rt-h"><span data-only="m">Mobile ratings and downloads</span><span data-only="tv" hidden>TV ratings and downloads</span></h2>
 <div class="rt-grid">
 <div class="rt-sum"><div class="rt-score" id="rt-avg">–</div><div class="rt-stars" id="rt-avgstars" aria-hidden="true">★★★★★</div><div class="rt-n" id="rt-n">No ratings yet</div></div>
 <div class="rt-bars" role="group" aria-label="Rating distribution"><div class="rt-row"><span>5</span><div class="rt-track"><i id="rt-b5"></i></div><span class="rt-c" id="rt-c5">0</span></div><div class="rt-row"><span>4</span><div class="rt-track"><i id="rt-b4"></i></div><span class="rt-c" id="rt-c4">0</span></div><div class="rt-row"><span>3</span><div class="rt-track"><i id="rt-b3"></i></div><span class="rt-c" id="rt-c3">0</span></div><div class="rt-row"><span>2</span><div class="rt-track"><i id="rt-b2"></i></div><span class="rt-c" id="rt-c2">0</span></div><div class="rt-row"><span>1</span><div class="rt-track"><i id="rt-b1"></i></div><span class="rt-c" id="rt-c1">0</span></div></div>
 <div class="rt-dl"><div class="rt-dln" id="rt-dl">–</div><div class="rt-dll">downloads</div></div>
 </div>
-<div class="rt-rate"><h3>Rate Juzt</h3><p id="rt-msg" aria-live="polite">Tap a star to rate the app. You can change your rating any time.</p><div class="rt-pick" id="rt-pick" role="radiogroup" aria-label="Your rating"><button type="button" role="radio" aria-checked="false" aria-label="1 star" data-n="1">★</button><button type="button" role="radio" aria-checked="false" aria-label="2 stars" data-n="2">★</button><button type="button" role="radio" aria-checked="false" aria-label="3 stars" data-n="3">★</button><button type="button" role="radio" aria-checked="false" aria-label="4 stars" data-n="4">★</button><button type="button" role="radio" aria-checked="false" aria-label="5 stars" data-n="5">★</button></div></div>
+<div class="rt-rate"><h3><span data-only="m">Rate Juzt for Mobile</span><span data-only="tv" hidden>Rate Juzt for TV</span></h3><p id="rt-msg" aria-live="polite">Tap a star to rate the app. You can change your rating any time.</p><div class="rt-pick" id="rt-pick" role="radiogroup" aria-label="Your rating"><button type="button" role="radio" aria-checked="false" aria-label="1 star" data-n="1">★</button><button type="button" role="radio" aria-checked="false" aria-label="2 stars" data-n="2">★</button><button type="button" role="radio" aria-checked="false" aria-label="3 stars" data-n="3">★</button><button type="button" role="radio" aria-checked="false" aria-label="4 stars" data-n="4">★</button><button type="button" role="radio" aria-checked="false" aria-label="5 stars" data-n="5">★</button></div></div>
 </section>
 <style>
 .rt{margin:0 0 56px;padding:32px;border:1px solid #232a3a;border-radius:28px;background:#0d111a}
@@ -154,7 +154,7 @@ header.open .mnav{display:flex;flex-direction:column;position:absolute;top:100%;
 @media (prefers-reduced-motion:reduce){.rt-track i,.rt-pick button{transition:none}}
 </style>
 <section class="rt cm" aria-labelledby="cm-h">
-<h2 id="cm-h">Comments</h2>
+<h2 id="cm-h"><span data-only="m">Mobile comments</span><span data-only="tv" hidden>TV comments</span></h2>
 <form id="cm-form">
 <label for="cm-name">Name (optional)</label>
 <input id="cm-name" maxlength="40" autocomplete="nickname">
@@ -233,7 +233,7 @@ header.open .mnav{display:flex;flex-direction:column;position:absolute;top:100%;
 .hs-label{font-size:13px;color:#a3acc2}
 @media (max-width:420px){.hs-item{padding:0 16px;min-width:0}}
 </style>
-<a class="hs" href="#get-juzt" aria-label="Ratings and downloads. Open the download page to rate Juzt.">
+<a class="hs" href="#get-juzt" aria-label="Total ratings and downloads for Mobile and TV. Open the download page to rate Juzt.">
 <span class="hs-item"><span class="hs-num"><span id="hs-avg">–</span> <span class="rt-stars" id="hs-stars" aria-hidden="true">★★★★★</span></span><span class="hs-label" id="hs-n">No ratings yet</span></span>
 <span class="hs-item"><span class="hs-num" id="hs-dl">–</span><span class="hs-label">downloads</span></span>
 </a>
@@ -453,8 +453,7 @@ lb.addEventListener('click',close);addEventListener('keydown',function(e){if(e.k
 <p style="margin:16px 0 0;color:#a3acc2;font-size:18px;max-width:28em">Install the APK, open the Anime tab and your first Continue Watching card is one episode away.</p>
 </div>
 <div style="flex:1 1 280px;min-width:0">
-<div class="dl-row"><a class="dl btn-main" href="#get-juzt" style="background:#8f7bff;color:#0b0e14;border:1.5px solid #8f7bff;text-decoration:none;font-weight:600;font-size:18px;padding:16px 26px;border-radius:999px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span>Mobile APK</span></a><a class="dl dl-tv" href="#get-juzt-tv" style="border:1.5px solid #8f7bff;color:#d9ddea;text-decoration:none;font-weight:600;font-size:18px;padding:16px 26px;border-radius:999px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>TV APK</span></a></div>
-<div style="margin-top:16px;font-size:14px;color:#8993ab"><span data-jz-meta></span></div>
+<div style="display:flex;flex-direction:column;max-width:290px"><a class="dl btn-main" href="#get-juzt" style="background:#8f7bff;color:#0b0e14;border:1.5px solid #8f7bff;text-decoration:none;font-weight:600;font-size:18px;padding:16px 26px;border-radius:999px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span>Mobile APK</span></a><div style="margin:8px 0 0;font-size:14px;color:#8993ab;text-align:center;min-height:1.5em"><span data-jz-meta></span></div><a class="dl dl-tv" href="#get-juzt-tv" style="margin-top:16px;border:1.5px solid #8f7bff;color:#d9ddea;text-decoration:none;font-weight:600;font-size:18px;padding:16px 26px;border-radius:999px"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>TV APK</span></a><div style="margin:8px 0 0;font-size:14px;color:#8993ab;text-align:center;min-height:1.5em"><span data-jz-tvmeta>Not available yet</span></div></div>
 </div>
 </div>
 </div>
@@ -615,7 +614,12 @@ addEventListener('resize',function(){if(innerWidth>760)set(false)});})();</scrip
 <script>
 (function(){
 var C=window.JUZT_FB||{},ok=!!(C.apiKey&&C.projectId&&C.projectId!=="YOUR_PROJECT_ID");
-var B="https://www.gstatic.com/firebasejs/10.12.2/",P=null,watching=false,last=0,mine=0;
+var B="https://www.gstatic.com/firebasejs/10.12.2/",P=null,watching=false,last={m:0,t:0};
+/* Mobile keeps the original data; TV has its own */
+var K={m:{stats:'stats',ratings:'ratings',key:'juzt-my-rating',name:'Mobile'},t:{stats:'statsTv',ratings:'ratingsTv',key:'juzt-my-rating-tv',name:'TV'}};
+var S={m:null,t:null},M={m:0,t:0};
+function plat(){return location.hash==='#get-juzt-tv'?'t':'m'}
+window.juztPlat=plat;
 var $=function(i){return document.getElementById(i)},nf=new Intl.NumberFormat('en');
 if(!$('rt-pick'))return;
 function sdk(){
@@ -627,55 +631,66 @@ function sdk(){
 function user(k){return k.auth.authStateReady().then(function(){return k.auth.currentUser||k.A.signInAnonymously(k.auth).then(function(r){return r.user})})}
 window.juztSdk=sdk;window.juztUser=user;
 function msg(t){$('rt-msg').textContent=t}
-function paint(d){
- d=d||{};var n=+d.ratingCount||0,sum=+d.ratingSum||0,st=[1,2,3,4,5].map(function(i){return Math.max(0,+d['star'+i]||0)}),mx=Math.max.apply(null,st.concat(1)),avg=n?sum/n:0;
- $('rt-avg').textContent=n?avg.toFixed(1):'–';
+function read(d){d=d||{};return{n:+d.ratingCount||0,sum:+d.ratingSum||0,st:[1,2,3,4,5].map(function(i){return Math.max(0,+d['star'+i]||0)}),dl:+d.downloads||0}}
+function count(n){return n?nf.format(n)+(n===1?' rating':' ratings'):'No ratings yet'}
+function paint(){
+ var p=plat(),d=read(S[p]),mx=Math.max.apply(null,d.st.concat(1)),avg=d.n?d.sum/d.n:0;
+ $('rt-avg').textContent=d.n?avg.toFixed(1):'–';
  $('rt-avgstars').style.setProperty('--p',(avg/5*100)+'%');
- $('rt-n').textContent=n?nf.format(n)+(n===1?' rating':' ratings'):'No ratings yet';
- for(var i=1;i<=5;i++){$('rt-b'+i).style.width=(st[i-1]/mx*100)+'%';$('rt-c'+i).textContent=nf.format(st[i-1])}
- $('rt-dl').textContent=d.downloads!=null?nf.format(+d.downloads||0):'–';
- $('hs-avg').textContent=$('rt-avg').textContent;
- $('hs-stars').style.setProperty('--p',(avg/5*100)+'%');
- $('hs-n').textContent=$('rt-n').textContent;
- $('hs-dl').textContent=$('rt-dl').textContent;
+ $('rt-n').textContent=count(d.n);
+ for(var i=1;i<=5;i++){$('rt-b'+i).style.width=(d.st[i-1]/mx*100)+'%';$('rt-c'+i).textContent=nf.format(d.st[i-1])}
+ $('rt-dl').textContent=S[p]?nf.format(d.dl):'–';
+ /* homepage: Mobile + TV, shown once both have loaded */
+ var m=read(S.m),t=read(S.t),n=m.n+t.n,all=n?(m.sum+t.sum)/n:0,ready=S.m&&S.t;
+ $('hs-avg').textContent=ready&&n?all.toFixed(1):'–';
+ $('hs-stars').style.setProperty('--p',(ready?all/5*100:0)+'%');
+ $('hs-n').textContent=ready?count(n):'No ratings yet';
+ $('hs-dl').textContent=ready?nf.format(m.dl+t.dl):'–';
 }
 var btns=[].slice.call($('rt-pick').querySelectorAll('button'));
 function show(n,hv){btns.forEach(function(b,i){b.classList.toggle(hv?'hv':'on',i<n);if(hv&&n===0)b.classList.remove('hv')})}
-function pick(n){mine=n;btns.forEach(function(b,i){b.classList.remove('hv');b.classList.toggle('on',i<n);b.setAttribute('aria-checked',i+1===n)});
- if(n){msg('You rated Juzt '+n+(n===1?' star':' stars')+'. Tap another star to change it.');try{localStorage.setItem('juzt-my-rating',n)}catch(e){}}}
+function pickShow(){
+ var p=plat(),n=M[p];
+ btns.forEach(function(b,i){b.classList.remove('hv');b.classList.toggle('on',i<n);b.setAttribute('aria-checked',i+1===n)});
+ msg(n?'You rated Juzt for '+K[p].name+' '+n+(n===1?' star':' stars')+'. Tap another star to change it.':'Tap a star to rate the '+K[p].name+' app. You can change your rating any time.');
+}
+function pick(p,n){M[p]=n;try{localStorage.setItem(K[p].key,n)}catch(e){}if(p===plat())pickShow()}
 function watch(){
  if(watching||!ok)return;watching=true;
  sdk().then(function(k){
-  k.F.onSnapshot(k.F.doc(k.db,'app','stats'),function(s){paint(s.exists()?s.data():{})},function(){});
-  return k.auth.authStateReady().then(function(){var u=k.auth.currentUser;if(u)return k.F.getDoc(k.F.doc(k.db,'ratings',u.uid)).then(function(r){if(r.exists())pick(r.data().stars)})});
+  ['m','t'].forEach(function(p){k.F.onSnapshot(k.F.doc(k.db,'app',K[p].stats),function(s){S[p]=s.exists()?s.data():{};paint()},function(){})});
+  return k.auth.authStateReady().then(function(){var u=k.auth.currentUser;if(u)['m','t'].forEach(function(p){k.F.getDoc(k.F.doc(k.db,K[p].ratings,u.uid)).then(function(r){if(r.exists())pick(p,r.data().stars)}).catch(function(){})})});
  }).catch(function(){watching=false});
 }
 function rate(n){
+ var p=plat();
  if(!ok){msg('Ratings will work once this site is connected to Firebase.');return}
  msg('Saving your rating…');
  sdk().then(function(k){return user(k).then(function(u){
-  var F=k.F,rr=F.doc(k.db,'ratings',u.uid),sr=F.doc(k.db,'app','stats');
+  var F=k.F,rr=F.doc(k.db,K[p].ratings,u.uid),sr=F.doc(k.db,'app',K[p].stats);
   return F.runTransaction(k.db,function(tx){return tx.get(rr).then(function(r){
    var old=r.exists()?r.data().stars:0;
    tx.set(rr,{stars:n});
    if(old!==n){var up={ratingSum:F.increment(n-old)};up['star'+n]=F.increment(1);if(old)up['star'+old]=F.increment(-1);else up.ratingCount=F.increment(1);tx.update(sr,up)}
   })});
- })}).then(function(){pick(n)}).catch(function(){msg('Could not save your rating. Please try again.')});
+ })}).then(function(){pick(p,n)}).catch(function(){if(p===plat())msg('Could not save your rating. Please try again.')});
 }
 btns.forEach(function(b,i){
  b.addEventListener('click',function(){rate(i+1)});
  b.addEventListener('mouseenter',function(){btns.forEach(function(x,j){x.classList.toggle('hv',j<=i)})});
 });
 $('rt-pick').addEventListener('mouseleave',function(){btns.forEach(function(x){x.classList.remove('hv')})});
-try{var m=+localStorage.getItem('juzt-my-rating');if(m>=1&&m<=5)pick(m)}catch(e){}
+['m','t'].forEach(function(p){try{var v=+localStorage.getItem(K[p].key);if(v>=1&&v<=5)M[p]=v}catch(e){}});
+pickShow();paint();
+addEventListener('hashchange',function(){pickShow();paint()});
 /* downloads: count every click that starts an APK download */
 function warm(e){var a=e.target.closest&&e.target.closest('[data-jz-apk],[data-jz-tvapk]');if(!a||!ok)return;var h=a.getAttribute('href')||'';if(h&&h.charAt(0)!=='#')sdk().then(user).catch(function(){})}
 ['pointerenter','touchstart','focusin'].forEach(function(t){document.addEventListener(t,warm,true)});
 document.addEventListener('click',function(e){
  var a=e.target.closest&&e.target.closest('[data-jz-apk],[data-jz-tvapk]');if(!a||!ok)return;
  var h=a.getAttribute('href')||'';if(!h||h.charAt(0)==='#')return;
- var now=Date.now();if(now-last<2000)return;last=now;
- sdk().then(function(k){return user(k).then(function(){return k.F.updateDoc(k.F.doc(k.db,'app','stats'),{downloads:k.F.increment(1)})})}).catch(function(){});
+ var p=a.hasAttribute('data-jz-tvapk')?'t':'m',now=Date.now();if(now-last[p]<2000)return;last[p]=now;
+ sdk().then(function(k){return user(k).then(function(){return k.F.updateDoc(k.F.doc(k.db,'app',K[p].stats),{downloads:k.F.increment(1)})})}).catch(function(){});
 },true);
 /* the homepage shows the numbers too, so start listening on load */
 addEventListener('hashchange',watch);watch();
@@ -684,7 +699,8 @@ addEventListener('hashchange',watch);watch();
 <script>
 /* comments: stored in Firestore collection "comments" */
 (function(){
-var $=function(i){return document.getElementById(i)},size=10,stop=null,last=0;
+var $=function(i){return document.getElementById(i)},size=10,stop=null,last=0,cur=null;
+function coll(p){return p==='t'?'commentsTv':'comments'}
 if(!$('cm-form')||!window.juztSdk)return;
 function msg(t){$('cm-msg').textContent=t}
 function item(d){
@@ -694,9 +710,11 @@ function item(d){
  p.textContent=d.text||'';li.append(b,t,p);return li;
 }
 function listen(){
+ var p=cur;
  window.juztSdk().then(function(k){
+  if(p!==cur)return;
   var F=k.F,old=stop;
-  stop=F.onSnapshot(F.query(F.collection(k.db,'comments'),F.orderBy('createdAt','desc'),F.limit(size+1)),function(s){
+  stop=F.onSnapshot(F.query(F.collection(k.db,coll(p)),F.orderBy('createdAt','desc'),F.limit(size+1)),function(s){
    var docs=s.docs;
    $('cm-list').replaceChildren.apply($('cm-list'),docs.slice(0,size).map(function(x){return item(x.data())}));
    $('cm-empty').hidden=docs.length>0;$('cm-empty').textContent='No comments yet. Be the first.';
@@ -707,20 +725,26 @@ function listen(){
 }
 $('cm-form').addEventListener('submit',function(e){
  e.preventDefault();
- var name=$('cm-name').value.trim(),text=$('cm-text').value.trim(),btn=$('cm-send');
+ var p=window.juztPlat(),name=$('cm-name').value.trim(),text=$('cm-text').value.trim(),btn=$('cm-send');
  if(!text){msg('Write a comment first.');return}
  if(Date.now()-last<30000){msg('Please wait a moment before posting again.');return}
  btn.disabled=true;msg('Posting…');
  window.juztSdk().then(function(k){return window.juztUser(k).then(function(u){
   var F=k.F;
-  return F.addDoc(F.collection(k.db,'comments'),{uid:u.uid,name:name,text:text,createdAt:F.serverTimestamp()});
+  return F.addDoc(F.collection(k.db,coll(p)),{uid:u.uid,name:name,text:text,createdAt:F.serverTimestamp()});
  })}).then(function(){last=Date.now();$('cm-text').value='';msg('Comment posted.');if(!stop)listen()})
  .catch(function(){msg('Could not post your comment. Please try again.')})
  .then(function(){btn.disabled=false});
 });
 $('cm-more').addEventListener('click',function(){size+=10;listen()});
-var started=false;
-function start(){if(!started&&location.hash.indexOf('#get-juzt')===0){started=true;listen()}}
+function start(){
+ if(location.hash.indexOf('#get-juzt')!==0)return;
+ var p=window.juztPlat();if(p===cur)return;
+ cur=p;size=10;if(stop){stop();stop=null}
+ $('cm-list').replaceChildren();$('cm-more').hidden=true;$('cm-text').value='';msg('Comments are public.');
+ $('cm-empty').hidden=false;$('cm-empty').textContent='Loading comments…';
+ listen();
+}
 addEventListener('hashchange',start);start();
 })();
 </script>
